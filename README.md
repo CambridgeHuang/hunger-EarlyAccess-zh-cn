@@ -4,18 +4,30 @@
 
 ## 下载
 
-**最新版 → [build-27261870-v3](https://github.com/CambridgeHuang/hunger-EarlyAccess-zh-cn/releases/latest)**
+**最新版 → [build-27261870-v3.1](https://github.com/CambridgeHuang/hunger-EarlyAccess-zh-cn/releases/latest)**
 
 在 Release 页面的 **Assets** 里下载 `HUNGER-zh-CN-build-*.zip`（**不要**下 Source code）。
+
+> ⚠️ **请使用 v3.1 或更新版本。v3 存在致命问题：文本汉化在全新环境下不生效，只有地图是中文的。**
 
 ## 安装
 
 1. Steam 库 → 右键《HUNGER》→ 管理 → 浏览本地文件
 2. 进入 `Hunger\Content\Paks\`
-3. 把压缩包里的 10 个文件全部复制进去（和 `Hunger-Windows.pak` 同级）
+3. 把压缩包里的 **12 个文件全部**复制进去（和 `Hunger-Windows.pak` 同级）
 4. **游戏内语言选 English**——中文写在游戏的 en 语言槽位里
 
-详细步骤、卸载方法、排错见包内《使用说明.txt》。
+### 12 个文件缺一不可
+
+尤其是这三个必须同时存在：
+
+```
+Hunger_P.pak
+Hunger_P.utoc
+Hunger_P.ucas
+```
+
+游戏引擎只加载「有同名 `.utoc` 陪伴的 `.pak`」。只复制 `.pak` 不复制 `.utoc`/`.ucas`，引擎会静默跳过，界面全是英文——不报错、不崩溃，就是不生效。
 
 ## 包含内容
 
@@ -32,11 +44,10 @@
 
 | 版本 | 适用 Build | 说明 |
 | --- | --- | --- |
-| **v3** | 27261870 | 新增地图汉化、外观名补全、地点名、精通审校 |
+| **v3.1** | 27261870 | **修复文本不生效**（补上 IoStore 容器） |
+| v3 | 27261870 | ⚠️ 文本不生效，请勿使用 |
 | v2 | 27083183 | 菜单 / 任务 / 精通汉化 |
 | v2 | 26890894 | Playtest 专用 |
-
-游戏更新后补丁会失效，需等对应版本。
 
 ## 已知缺口
 
